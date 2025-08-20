@@ -1,0 +1,6 @@
+@RdpManagerAPI_HostAddress = http://localhost:5204
+
+GET {{RdpManagerAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

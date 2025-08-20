@@ -1,0 +1,55 @@
+# .NET / C#
+backend/bin/
+backend/obj/
+backend/*.user
+backend/.vs/
+backend/.vscode/
+backend/appsettings.Development.json
+
+# Node.js / React
+frontend/node_modules/
+frontend/build/
+frontend/dist/
+frontend/.env.local
+frontend/.env.development.local
+frontend/.env.test.local
+frontend/.env.production.local
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# IDE
+.vscode/
+.vs/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.temp
+*.swp
+*.swo
+
+# RDP files (generated)
+*.rdp
+
+# Certificates
+*.pfx
+*.p12
+*.key
+*.pem
